@@ -29,6 +29,7 @@ You will be prompted to open each file individually. To ensure the safety of you
 files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and `xl_items.bin` files back into the recomp folder.
 
 ## Additional info
+More features may be added to the backlog.
 
 ### Currently working conversions
 - Playable officer stats, currently equipped items and weapons, merit, rank, and Musou mode progress.
@@ -37,12 +38,12 @@ files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and
 - Unlocked Dynasty Tactics costumes for Lu Bu and Sun Shang Xiang (for Xtreme Legends).
 - Stage unlocks for base game and Xtreme Legends.
 - Musou mode save slots 1, 2, and 3 (replaces slots 1, 2, and 3 in the Recomp, please use a clean file).
+- Bodyguard names, stats, and equipment.
 
 ### Currently in progress/planned
-- Bodyguard names, stats, and equipment.
 - Currently set game settings.
 - Challenge mode and stage ranking records.
-- Unlocked cutscenes.
+- Unlocked FMV movies in the movie viewer.
 - Support for the base game and other regions.
 
 ### Out of scope
