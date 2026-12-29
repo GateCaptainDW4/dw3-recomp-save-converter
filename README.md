@@ -30,7 +30,7 @@ files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and
 
 ## Additional info
 
-# Currently working conversions
+### Currently working conversions
 - Playable officer stats, currently equipped items and weapons, merit, rank, and Musou mode progress.
 - Unlocked weapons and items for both base game and Xtreme Legends.
 - Unlocked characters.
@@ -38,13 +38,13 @@ files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and
 - Stage unlocks for base game and Xtreme Legends.
 - Musou mode save slots 1, 2, and 3 (replaces slots 1, 2, and 3 in the Recomp, please use a clean file).
 
-# Currently in progress
+### Currently in progress
 - Bodyguard names, stats, and equipment.
 - Currently set game settings.
 - Challenge mode and stage ranking records.
 - Unlocked cutscenes.
 
-# Out of scoope
+### Out of scope
 - Interim save data - too long and formatted too differently from the Xbox version (at least to my knowledge). If you have interim
   save data on your PS2 save, either complete the battle or abandon it.
 - Unlocked endings - it's a feature unique to the Xbox version of the game.
