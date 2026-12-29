@@ -1,6 +1,5 @@
 # DW3 Recompiled: PS2 to PC Save Converter
-A tool that converts PS2 Dynasty Warriors 3: Xtreme Legends save files to work with Dynasty Warriors 3: Recompiled,
-the XBE Recomp by XthemastaX.
+A tool that converts PS2 Dynasty Warriors 3: Xtreme Legends save files to work with [Dynasty Warriors 3: XBE Recomp by XthemastaX](https://github.com/XthemastaX/DW3-XBE-Recomp).
 
 > [!NOTE]
 > As of right now, only the USA version of Dynasty Warriors 3: Xtreme Legends is supported by this tool. Support
