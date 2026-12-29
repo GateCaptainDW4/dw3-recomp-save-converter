@@ -38,11 +38,12 @@ files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and
 - Stage unlocks for base game and Xtreme Legends.
 - Musou mode save slots 1, 2, and 3 (replaces slots 1, 2, and 3 in the Recomp, please use a clean file).
 
-### Currently in progress
+### Currently in progress/planned
 - Bodyguard names, stats, and equipment.
 - Currently set game settings.
 - Challenge mode and stage ranking records.
 - Unlocked cutscenes.
+- Support for the base game and other regions.
 
 ### Out of scope
 - Interim save data - too long and formatted too differently from the Xbox version (at least to my knowledge). If you have interim
