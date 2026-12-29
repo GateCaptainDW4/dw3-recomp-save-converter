@@ -8,8 +8,8 @@ A tool that converts PS2 Dynasty Warriors 3: Xtreme Legends save files to work w
 ## What You'll Need
 - **Java** is required to run this program. You can download it [here](https://www.java.com/en/download/manual.jsp).
 - **A Dynasty Warriors 3/Xtreme Legends save** in the form of an EMS `.psu` file. If it's in a different format,
-- you can use an external tool like [mymc](http://www.csclub.uwaterloo.ca:11068/mymc/) to convert it or export it if
-- you're using a PCSX2 `.ps2` memory card.
+  you can use an external tool like [mymc](http://www.csclub.uwaterloo.ca:11068/mymc/) to convert it or export it if
+  you're using a PCSX2 `.ps2` memory card.
 - **A Dynasty Warriors 3: Recompiled save** in the form of `DW3X.DAT` which can be found in
 - `DW3_PC_Port\hdd\E\UDATA\4b4f0003\E127F5D9887D`.
 - **`xl_items.bin`** from the root folder of the recomp (if using an Xtreme Legends save file).
