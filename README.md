@@ -25,8 +25,9 @@ file, or run the following commands in the root folder of the conversion tool:
 - `java -jar DW3RecompSaveConverter.jar`        <-- For converting your PS2 save.
 - `java -jar DW3RecompSaveConverter.jar -s`     <-- To re-sign a recomp save file.
 
-You will be prompted to open each file individually. To ensure the safety of your files, it's recommended to put all 2/3 save
-files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and `xl_items.bin` files back into the recomp folder.
+You will be prompted to open each file individually. To ensure the safety of your files, it's recommended to put all 2 (3 for XL) 
+save files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and `xl_items.bin` files back into the recomp 
+folder.
 
 ## Additional info
 More features may be added to the backlog.
