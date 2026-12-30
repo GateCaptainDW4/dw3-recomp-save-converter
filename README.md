@@ -29,7 +29,7 @@ You will be prompted to open each file individually. To ensure the safety of you
 save files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and `xl_items.bin` files back into the recomp 
 folder.
 
-[![Tutorial Video](https://youtu.be/1lL0wtbvKJ4)](https://youtu.be/1lL0wtbvKJ4)
+[Tutorial Video on YouTube](https://youtu.be/1lL0wtbvKJ4)
 
 ## Additional info
 More features may be added to the backlog.
