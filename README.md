@@ -5,7 +5,7 @@ A tool that converts PS2 Dynasty Warriors 3: Xtreme Legends save files to work w
 > As of right now, only the USA version of Dynasty Warriors 3: Xtreme Legends is supported by this tool. Support
 > for the base game and other regions is planned.
 
-> [!BUG WARNING]
+> [Bug Warning]
 > There is currently a bug where Xtreme Musou slots are flagged as Original. This will be resolved in the next update.
 
 ## What You'll Need
