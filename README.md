@@ -29,6 +29,8 @@ You will be prompted to open each file individually. To ensure the safety of you
 save files in an isolated folder, convert your PS2 save, then copy the `DW3X.DAT` and `xl_items.bin` files back into the recomp 
 folder.
 
+[![Tutorial Video](https://youtu.be/1lL0wtbvKJ4)](https://youtu.be/1lL0wtbvKJ4)
+
 ## Additional info
 More features may be added to the backlog.
 
@@ -50,4 +52,7 @@ More features may be added to the backlog.
 ### Out of scope
 - Interim save data - too long and formatted too differently from the Xbox version (at least to my knowledge). If you have interim
   save data on your PS2 save, either complete the battle or abandon it.
-- Unlocked endings - it's a feature unique to the Xbox version of the game.
+- Unlocked endings - it's a feature unique to the Xbox version of the game. 
+
+## Credits
+- [XthemastaX](https://github.com/XthemastaX) for valuable information on the Recomp save file structure.
