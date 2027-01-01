@@ -9,7 +9,7 @@ A tool that converts PS2 Dynasty Warriors 3: Xtreme Legends save files to work w
 > There is currently a bug where Xtreme Musou slots are flagged as Original. This will be resolved in the next update.
 
 ## What You'll Need
-- **Java JDK** is required to run this program. You can download it [here](https://www.oracle.com/java/technologies/downloads/).
+- **Java JDK 21+** is required to run this program. You can download it [here](https://www.oracle.com/java/technologies/downloads/).
 - **A Dynasty Warriors 3/Xtreme Legends save** in the form of an EMS `.psu` file. If it's in a different format,
   you can use an external tool like [mymc](http://www.csclub.uwaterloo.ca:11068/mymc/) to convert it or export it if
   you're using a PCSX2 `.ps2` memory card.
